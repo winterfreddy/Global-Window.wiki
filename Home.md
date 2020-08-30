@@ -1,4 +1,6 @@
-Welcome to the Global-Window wiki!
+Welcome to the Global Window wiki!
+
+[Global Window Live Demo](www.google.com)
 
 * [Background and Overview](https://github.com/winterfreddy/Global-Window/wiki/Background-and-Overview)
 
@@ -8,8 +10,8 @@ Welcome to the Global-Window wiki!
   * [Adam Klimmek](https://github.com/AdamKlimmek)
   * [Kevin Zhang](https://github.com/kxwzhang)
 
-# Functionality and MVP
+* [Functionality and MVP](https://github.com/winterfreddy/Global-Window/wiki/Functionality-and-MVP)
 
-# Technologies and Technical Challenges
+* [Technologies and Technical Challenges](https://github.com/winterfreddy/Global-Window/wiki/Technologies-and-Technical-Challenges)
 
-# Group Members and Work Breakdown
+* [Group Members and Work Breakdown](https://github.com/winterfreddy/Global-Window/wiki/Group-Members-and-Work-Breakdown)
