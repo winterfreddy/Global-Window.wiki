@@ -1,6 +1,6 @@
 # Functionality and MVP
 * User Auth
-  * Users can signup, signin, and signout of the app
+  * Users can signup, login, and logout of the app
 * Photo Upload / Delete
   * Edit location of image
 * Interact with Google Maps to view photos
