@@ -1,3 +1,4 @@
+# Functionality and MVP
 * User Auth
 * Photo Upload / Delete
   * Edit location of image
