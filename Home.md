@@ -1,6 +1,6 @@
 Welcome to the Global Window wiki!
 
-[Global Window Live Demo](www.google.com)
+[Global Window Live Demo](https://global-window.herokuapp.com/#/)
 
 [Background and Overview](https://github.com/winterfreddy/Global-Window/wiki/Background-and-Overview)
 
