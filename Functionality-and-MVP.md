@@ -7,7 +7,7 @@
   * Users can delete their own posted image(s)
 * Interact with Google Maps to view photos
   * Users can view existing pins for each photo on the google maps, and each pin is associated with an uploaded photo (in the sidebar)
-  * Users can move around on the map
+  * Users can move around on the map to view other pins
   * Users can zoom in / out of the map
   * Users can drop pins on the map (when uploading/editing their own posted image(s)
 * 'Favorite' photos
